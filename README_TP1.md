@@ -62,4 +62,3 @@ Si la base ya existía antes, comprobar manualmente que ambas cuentas estén pre
 8. Verificar datos en pgAdmin.
 
 > Nota: en este entorno no se pudo ejecutar Maven Wrapper porque requiere descargar Maven desde Internet. La validación final de compilación/ejecución debe hacerse localmente en IntelliJ.
-<!-- Revision de configuracion inicial de proyecto -->
