@@ -36,3 +36,4 @@ INSERT INTO productos (nombre, descripcion, precio, stock, co2, imagen, tallas, 
 SELECT 'Polo de Algodon Organico','Polo de algodon organico certificado.',45,20,2.1,'images/polo.png','S,M,L,XL',c.id
 FROM categorias c WHERE c.nombre='Polos'
 AND NOT EXISTS (SELECT 1 FROM productos WHERE nombre='Polo de Algodon Organico');
+-- Revision de integridad de registros iniciales
